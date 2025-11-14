@@ -1,0 +1,69 @@
+.container {
+  max-width: 600px;
+  margin: auto;
+  margin-top: 40px;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  text-align: center;
+}
+
+.input-box {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: 1px solid #555;
+  border-radius: 4px;
+}
+
+.check-row {
+  margin-top: 10px;
+}
+
+.btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #0066ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+
+.error-box {
+  margin-top: 15px;
+  padding: 10px;
+  background-color: #ffdddd;
+  border-left: 4px solid red;
+}
+
+.repo-table {
+  width: 100%;
+  margin-top: 20px;
+  border-collapse: collapse;
+}
+
+.repo-table th,
+.repo-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.repo-table th {
+  background-color: #eee;
+}
+
+.repo-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.repo-table tr:hover {
+  background-color: #e8f4ff;
+  transition: 0.3s;
+}

@@ -1,0 +1,47 @@
+<div class="container">
+  <h2>GitHub Repo Finder</h2>
+
+  <form (ngSubmit)="onSubmit()">
+    <input
+      type="text"
+      placeholder="Enter GitHub username"
+      [(ngModel)]="username"
+      name="username"
+      required
+      class="input-box"
+    />
+
+    <div class="check-row">
+      <input type="checkbox" [(ngModel)]="includeForks" name="includeForks" />
+      <label>Include forks</label>
+    </div>
+
+    <button class="btn" [disabled]="!username">Submit</button>
+  </form>
+
+  <!-- ERROR -->
+  <div *ngIf="errorMessage" class="error-box">
+    {{ errorMessage }}
+  </div>
+
+  <!-- TABLE RESULTS -->
+  <table *ngIf="repos.length > 0" class="repo-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Stars</th>
+        <th>Size (KB)</th>
+        <th>Forked?</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let repo of repos">
+        <td>{{ repo.name }}</td>
+        <td>{{ repo.stargazers_count }}</td>
+        <td>{{ repo.size }}</td>
+        <td>{{ repo.fork ? 'Yes' : 'No' }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
